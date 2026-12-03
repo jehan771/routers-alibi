@@ -1,0 +1,1 @@
+Write one funny line, at most 140 characters, spoken in the voice of a WiFi router explaining why it dropped the connection at exactly the wrong moment. The program writes the line to /output/entry.txt.
